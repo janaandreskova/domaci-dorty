@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Domácí dorty od Jules</title>
+  <meta name="description" content="Domácí dorty od Jules — ruční výroba s láskou v Táboře a Brně. Vegan, bezlepkové a zdravé dorty na míru pro každou příležitost.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Dancing+Script:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════════ -->
+  <header id="header">
+    <nav class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-script">Jules</span>
+        <span class="logo-tagline">Domácí dorty</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#nabidka">Nabídka</a></li>
+        <li><a href="#o-mne">O mně</a></li>
+        <li><a href="#styl">Styl</a></li>
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#kontakt" class="nav-cta">Objednat</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Otevřít menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#nabidka" class="ml">Nabídka</a></li>
+        <li><a href="#o-mne" class="ml">O mně</a></li>
+        <li><a href="#styl" class="ml">Styl</a></li>
+        <li><a href="#galerie" class="ml">Galerie</a></li>
+        <li><a href="#kontakt" class="ml ml-cta">Objednat dort</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-orbs">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-content">
+        <p class="hero-eyebrow">✦ &nbsp;handmade with love&nbsp; ✦</p>
+        <h1 class="hero-title">
+          Domácí dorty<br>
+          <em>od Jules</em>
+        </h1>
+        <p class="hero-subtitle">Každý dort je příběh — nechte mě napsat ten váš.</p>
+        <div class="hero-chips">
+          <span><i class="fa-solid fa-seedling"></i> Vegan</span>
+          <span><i class="fa-solid fa-wheat-awn"></i> Bezlepkové</span>
+          <span><i class="fa-solid fa-leaf"></i> Zdravé</span>
+        </div>
+        <div class="hero-btns">
+          <a href="#nabidka" class="btn btn-white">Prohlédnout nabídku</a>
+          <a href="#kontakt" class="btn btn-outline">Objednat dort</a>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <img src="dort-foto.jpg" alt="Domácí dort od Jules">
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-bar"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       NABÍDKA
+  ══════════════════════════════════════════ -->
+  <section id="nabidka">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">Co si dáte?</span>
+        <h2>Moje dorty</h2>
+        <p class="subtitle">Každý dort vyrábím ručně z pečlivě vybraných surovin. Ceny jsou za dort pro 8–10 osob.</p>
+      </div>
+
+      <div class="cakes-grid">
+
+        <!-- Sametový Sen -->
+        <article class="cake-card reveal">
+          <div class="cake-img ci-1">
+            <div class="cake-emoji">🎂</div>
+          </div>
+          <div class="cake-body">
+            <div class="badges">
+              <span class="badge b-classic">Klasik</span>
+            </div>
+            <h3>Sametový Sen</h3>
+            <p>Jemný červený sametový dort s hedvábným sýrovým frosting a vanilkovým krémem. Romantický klasik v moderním kabátě.</p>
+            <div class="cake-foot">
+              <span class="price">850 Kč</span>
+              <a href="#kontakt" class="btn-ghost" data-cake="sametovy-sen">Chci tento dort</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Lesní Magie -->
+        <article class="cake-card reveal">
+          <div class="cake-img ci-2">
+            <div class="cake-emoji">🫐</div>
+          </div>
+          <div class="cake-body">
+            <div class="badges">
+              <span class="badge b-vegan">Vegan</span>
+              <span class="badge b-gf">Bezlepkový</span>
+            </div>
+            <h3>Lesní Magie</h3>
+            <p>Vrstvený borůvkový dort s nádechem matcha a lehkým kokosovým krémem. Jako procházka mlžným lesem v ranní mlze.</p>
+            <div class="cake-foot">
+              <span class="price">820 Kč</span>
+              <a href="#kontakt" class="btn-ghost" data-cake="lesni-magie">Chci tento dort</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tropický Ráj -->
+        <article class="cake-card reveal">
+          <div class="cake-img ci-3">
+            <div class="cake-emoji">🥭</div>
+          </div>
+          <div class="cake-body">
+            <div class="badges">
+              <span class="badge b-vegan">Vegan</span>
+              <span class="badge b-seasonal">Sezónní</span>
+            </div>
+            <h3>Tropický Ráj</h3>
+            <p>Exotická trojice manga, kokosového mléka a mučenky v lehkém letním dortu. Dovolená na jazyku i bez odletu.</p>
+            <div class="cake-foot">
+              <span class="price">920 Kč</span>
+              <a href="#kontakt" class="btn-ghost" data-cake="tropicky-raj">Chci tento dort</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Temný Rytíř -->
+        <article class="cake-card reveal">
+          <div class="cake-img ci-4">
+            <div class="cake-emoji">🍫</div>
+          </div>
+          <div class="cake-body">
+            <div class="badges">
+              <span class="badge b-bestseller">⭐ Bestseller</span>
+            </div>
+            <h3>Temný Rytíř</h3>
+            <p>Tři druhy čokolády, hořká ganache a křupavé kakaové pralinky. Pro ty, kteří to se čokoládou myslí vážně.</p>
+            <div class="cake-foot">
+              <span class="price">780 Kč</span>
+              <a href="#kontakt" class="btn-ghost" data-cake="temny-rytir">Chci tento dort</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Jarní Zahrada -->
+        <article class="cake-card reveal">
+          <div class="cake-img ci-5">
+            <div class="cake-emoji">🌸</div>
+          </div>
+          <div class="cake-body">
+            <div class="badges">
+              <span class="badge b-gf">Bezlepkový</span>
+              <span class="badge b-healthy">Zdravý</span>
+            </div>
+            <h3>Jarní Zahrada</h3>
+            <p>Vzdušný citrónový dort vonící levandulí s bobulovitou tečkou a meringue pusinkami. Jako první teplý den jara.</p>
+            <div class="cake-foot">
+              <span class="price">800 Kč</span>
+              <a href="#kontakt" class="btn-ghost" data-cake="jarni-zahrada">Chci tento dort</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Japonský Šepot -->
+        <article class="cake-card reveal">
+          <div class="cake-img ci-6">
+            <div class="cake-emoji">🍵</div>
+          </div>
+          <div class="cake-body">
+            <div class="badges">
+              <span class="badge b-vegan">Vegan</span>
+              <span class="badge b-special">Speciální</span>
+            </div>
+            <h3>Japonský Šepot</h3>
+            <p>Jemný matcha dort s bílou čokoládou a sakurovými třešněmi. Minimalistická elegance inspirovaná Dálným východem.</p>
+            <div class="cake-foot">
+              <span class="price">950 Kč</span>
+              <a href="#kontakt" class="btn-ghost" data-cake="japonsky-sepot">Chci tento dort</a>
+            </div>
+          </div>
+        </article>
+
+      </div><!-- /cakes-grid -->
+
+      <p class="note reveal">
+        Ceny jsou orientační za dort pro 8–10 osob. Přesnou cenu upřesním po objednávce dle velikosti a úprav.
+        Všechny dorty lze přizpůsobit vašim přáním a alergiím — stačí napsat.
+      </p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       O MNĚ
+  ══════════════════════════════════════════ -->
+  <section id="o-mne">
+    <div class="container">
+      <div class="o-mne-grid">
+
+        <div class="o-mne-visual reveal">
+          <div class="portrait">
+            <div class="portrait-inner">
+              <div class="portrait-glow"></div>
+              <span class="portrait-emoji">👩‍🍳</span>
+            </div>
+            <div class="portrait-ring"></div>
+            <div class="pdot pdot-1"></div>
+            <div class="pdot pdot-2"></div>
+          </div>
+          <div class="stats-row">
+            <div class="stat">
+              <span class="sn">3+</span>
+              <span class="sl">roky pečení</span>
+            </div>
+            <div class="stat">
+              <span class="sn">50+</span>
+              <span class="sl">spokojených zákazníků</span>
+            </div>
+            <div class="stat">
+              <span class="sn">♡</span>
+              <span class="sl">v každém dortu</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="o-mne-content reveal">
+          <span class="eyebrow">Kdo jsem?</span>
+          <h2>O mně</h2>
+          <p class="lead">Ahoj! Jsem Jules, studentka z Brna a Tábora s velkou vášní pro pečení a kreativní cukrářství.</p>
+          <p>Dorty dělám od svých třinácti let, kdy jsem si poprvé upekla čokoládový dort na narozeniny a celá rodina žasla. Od té doby jsem prošla stovkami receptů, zkoumala techniky cukrářů z celého světa a hlavně — hodně ochutnávala.</p>
+          <p>Každý dort pro mě není jen pečivo. Je to příběh, oslava, sdílená radost. Pracuji výhradně z kvalitních surovin, nakupuji lokálně a dbám na každý detail — od výběru mouky přes dekoraci až po zabalení.</p>
+          <p>Vedle studia si tak přivydělávám tím, co mě opravdu baví, a to je ten nejlepší základ. Do každého dortu vkládám 100 % srdce.</p>
+          <span class="signature">— Jules ♡</span>
+          <div class="values">
+            <div class="value"><i class="fa-solid fa-seedling"></i> Lokální suroviny</div>
+            <div class="value"><i class="fa-solid fa-hands-holding-heart"></i> Ruční výroba</div>
+            <div class="value"><i class="fa-solid fa-wand-magic-sparkles"></i> Na míru vašim přáním</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       STYL DORTŮ
+  ══════════════════════════════════════════ -->
+  <section id="styl">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">Pro každého něco</span>
+        <h2>Styl mých dortů</h2>
+        <p class="subtitle">Věřím, že dobrý dort by měl být dostupný pro každého. Proto nabízím alternativy pro různé životní styly a potřeby.</p>
+      </div>
+
+      <div class="styl-grid">
+        <div class="styl-card reveal">
+          <div class="styl-icon icon-green">🌱</div>
+          <h3>Vegan dorty</h3>
+          <p>Žádná vejce, žádné mléčné výrobky — jen čistá, rostlinná dobrota. Používám aquafabu, mandlové mléko a kokosový krém, které v dortu ani nepoznáte.</p>
+          <ul>
+            <li>Kokosové a mandlové krémy</li>
+            <li>Aquafaba místo vajec</li>
+            <li>Rostlinné máslo a mléko</li>
+            <li>Přírodní barviva a extrakty</li>
+          </ul>
+        </div>
+        <div class="styl-card reveal">
+          <div class="styl-icon icon-orange">🌾</div>
+          <h3>Bezlepkové dorty</h3>
+          <p>Pro celiaky i ty, kteří se lepku vyhýbají z vlastního rozhodnutí. Peču z mandlové, rýžové a pohankové mouky s certifikovanými surovinami.</p>
+          <ul>
+            <li>Mandlová a rýžová mouka</li>
+            <li>Certifikované bezlepkové suroviny</li>
+            <li>Oddělená příprava</li>
+            <li>Přehledné označení alergenů</li>
+          </ul>
+        </div>
+        <div class="styl-card reveal">
+          <div class="styl-icon icon-blue">💚</div>
+          <h3>Zdravé dorty</h3>
+          <p>Méně cukru, více výživy. Dortíky plné ořechů, ovoce, datlů a přirozeně sladkých surovin. Radost bez výčitek svědomí.</p>
+          <ul>
+            <li>Datlový a javorový sirup</li>
+            <li>Přidaná semínka a ořechy</li>
+            <li>Sezónní čerstvé ovoce</li>
+            <li>Minimum průmyslového cukru</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="styl-cta reveal">
+        <p>Každý dort lze přizpůsobit vašim potřebám. Napište mi a společně vymyslíme váš ideální dort.</p>
+        <a href="#kontakt" class="btn btn-primary">Napsat Jules</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       GALERIE
+  ══════════════════════════════════════════ -->
+  <section id="galerie">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">Moje dílo</span>
+        <h2>Galerie dortů</h2>
+        <p class="subtitle">Ukázka dortů, které jsem vytvořila pro spokojené zákazníky. Každý byl jiný, každý byl jedinečný.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gi gi-1 reveal" data-icon="🎂"><div class="gi-lbl"><span>Narozeninový</span></div></div>
+        <div class="gi gi-2 reveal" data-icon="🍰"><div class="gi-lbl"><span>Svatební mini</span></div></div>
+        <div class="gi gi-3 gi-tall reveal" data-icon="🎂"><div class="gi-lbl"><span>Třípatrový</span></div></div>
+        <div class="gi gi-4 reveal" data-icon="🍵"><div class="gi-lbl"><span>Vegan matcha</span></div></div>
+        <div class="gi gi-5 reveal" data-icon="🥭"><div class="gi-lbl"><span>Ovocný letní</span></div></div>
+        <div class="gi gi-6 gi-wide reveal" data-icon="🍫"><div class="gi-lbl"><span>Čokoládový luxus</span></div></div>
+        <div class="gi gi-7 reveal" data-icon="🌸"><div class="gi-lbl"><span>Jarní levandule</span></div></div>
+        <div class="gi gi-8 reveal" data-icon="🍋"><div class="gi-lbl"><span>Citronový</span></div></div>
+        <div class="gi gi-9 reveal" data-icon="🍓"><div class="gi-lbl"><span>Jahodový</span></div></div>
+      </div>
+
+      <p class="gallery-note reveal">Chcete vidět více? Sledujte mě na Instagramu nebo si napište — ráda pošlu další fotky.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       KONTAKT / OBJEDNÁVKA
+  ══════════════════════════════════════════ -->
+  <section id="kontakt">
+    <div class="container">
+      <div class="kontakt-grid">
+
+        <div class="kontakt-info reveal">
+          <span class="eyebrow">Napište mi</span>
+          <h2>Objednat dort</h2>
+          <p class="kontakt-desc">Ráda se poradím o vašem dortu a přizpůsobím ho vašim potřebám. Objednávky přijímám s předstihem minimálně 5 dní.</p>
+
+          <div class="info-list">
+            <div class="info-item">
+              <div class="info-ico"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <span class="info-label">Telefon</span>
+                <a href="tel:444555666" class="info-val">444 555 666</a>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-ico"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <span class="info-label">Dostupná v</span>
+                <span class="info-val">Tábor &amp; Brno</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-ico"><i class="fa-regular fa-clock"></i></div>
+              <div>
+                <span class="info-label">Objednávky</span>
+                <span class="info-val">Min. 5 dní předem</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-row">
+            <a href="#" class="soc" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="soc" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="soc" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <form class="order-form reveal" id="orderForm" novalidate>
+          <div class="form-row">
+            <div class="fg">
+              <label for="jmeno">Jméno *</label>
+              <input type="text" id="jmeno" placeholder="Vaše jméno" required>
+              <span class="ferr">Prosím zadejte jméno</span>
+            </div>
+            <div class="fg">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" placeholder="vas@email.cz" required>
+              <span class="ferr">Zadejte platný e-mail</span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="fg">
+              <label for="telefon">Telefon</label>
+              <input type="tel" id="telefon" placeholder="+420 ...">
+            </div>
+            <div class="fg">
+              <label for="dort">Typ dortu *</label>
+              <select id="dort" required>
+                <option value="">Vyberte dort…</option>
+                <option value="sametovy-sen">Sametový Sen — 850 Kč</option>
+                <option value="lesni-magie">Lesní Magie — 820 Kč</option>
+                <option value="tropicky-raj">Tropický Ráj — 920 Kč</option>
+                <option value="temny-rytir">Temný Rytíř — 780 Kč</option>
+                <option value="jarni-zahrada">Jarní Zahrada — 800 Kč</option>
+                <option value="japonsky-sepot">Japonský Šepot — 950 Kč</option>
+                <option value="vlastni">Vlastní přání</option>
+              </select>
+              <span class="ferr">Prosím vyberte dort</span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="fg">
+              <label for="datum">Datum převzetí *</label>
+              <input type="date" id="datum" required>
+              <span class="ferr">Prosím zadejte datum</span>
+            </div>
+            <div class="fg">
+              <label for="porce">Počet porcí</label>
+              <select id="porce">
+                <option value="8-10">8–10 osob</option>
+                <option value="12-15">12–15 osob</option>
+                <option value="20+">20+ osob</option>
+              </select>
+            </div>
+          </div>
+          <div class="fg">
+            <label for="zprava">Vaše přání / poznámka</label>
+            <textarea id="zprava" rows="4" placeholder="Popište mi svá přání, alergie, nebo speciální dekoraci…"></textarea>
+          </div>
+          <div class="fg fg-check">
+            <input type="checkbox" id="souhlas" required>
+            <label for="souhlas">Souhlasím se zpracováním osobních údajů *</label>
+            <span class="ferr ferr-check">Potvrďte prosím souhlas</span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit">
+            <i class="fa-solid fa-paper-plane"></i>
+            Odeslat objednávku
+          </button>
+          <div class="form-ok" id="formOk">
+            <i class="fa-solid fa-circle-check"></i>
+            <strong>Objednávka přijata!</strong>
+            <span>Ozvám se vám do 24 hodin pro potvrzení. Díky! 🎂</span>
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════ -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo logo-light">
+          <span class="logo-script">Jules</span>
+          <span class="logo-tagline">Domácí dorty</span>
+        </div>
+        <p>Ruční výroba dortů s láskou<br>Tábor &amp; Brno</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigace</h4>
+        <ul>
+          <li><a href="#nabidka">Nabídka</a></li>
+          <li><a href="#o-mne">O mně</a></li>
+          <li><a href="#styl">Styl dortů</a></li>
+          <li><a href="#galerie">Galerie</a></li>
+          <li><a href="#kontakt">Objednat</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <p><i class="fa-solid fa-phone"></i><a href="tel:444555666">444 555 666</a></p>
+        <p><i class="fa-solid fa-location-dot"></i>Tábor &amp; Brno</p>
+        <p><i class="fa-regular fa-clock"></i>Min. 5 dní předem</p>
+      </div>
+      <div class="footer-col">
+        <h4>Sledujte mě</h4>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Domácí dorty od Jules &nbsp;·&nbsp; Vyrobeno s ♡ v Brně &amp; Táboře</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
